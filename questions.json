@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "ENG-001",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Neither of the boys ___ ready for the race.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "be"
+    ],
+    "answer": "is",
+    "explanation": "Neither is singular, so it takes 'is'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-002",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The basket of apples ___ on the kitchen counter.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "The subject is 'basket', which is singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-003",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "My sister and I ___ the school library every Friday.",
+    "options": [
+      "visit",
+      "visits",
+      "visiting",
+      "has visited"
+    ],
+    "answer": "visit",
+    "explanation": "A compound subject joined by 'and' takes a plural verb.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-004",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Each of the pupils ___ a library card.",
+    "options": [
+      "has",
+      "have",
+      "having",
+      "are having"
+    ],
+    "answer": "has",
+    "explanation": "'Each' is singular and takes 'has'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-005",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The news ___ surprising to everyone.",
+    "options": [
+      "was",
+      "were",
+      "are",
+      "have"
+    ],
+    "answer": "was",
+    "explanation": "'News' is an uncountable singular noun.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-006",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The group of dancers ___ practising now.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "The head noun 'group' is singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-007",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Both of the kittens ___ asleep.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "'Both' refers to two, so use a plural verb.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-008",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "One of my classmates ___ in the choir.",
+    "options": [
+      "sing",
+      "sings",
+      "singing",
+      "have sung"
+    ],
+    "answer": "sings",
+    "explanation": "'One' is singular and takes 'sings'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-009",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "There ___ several ways to solve the puzzle.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "The real subject 'several ways' is plural.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-010",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "A pair of shoes ___ beside the door.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "'A pair' is treated as singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-011",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The group of dancers ___ practising now.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "The head noun 'group' is singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-012",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Both of the kittens ___ asleep.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "'Both' refers to two, so use a plural verb.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-013",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "One of my classmates ___ in the choir.",
+    "options": [
+      "sing",
+      "sings",
+      "singing",
+      "have sung"
+    ],
+    "answer": "sings",
+    "explanation": "'One' is singular and takes 'sings'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-014",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "There ___ several ways to solve the puzzle.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "The real subject 'several ways' is plural.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-015",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "A pair of shoes ___ beside the door.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "'A pair' is treated as singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-016",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The group of dancers ___ practising now.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "The head noun 'group' is singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-017",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Both of the kittens ___ asleep.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "'Both' refers to two, so use a plural verb.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-018",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "One of my classmates ___ in the choir.",
+    "options": [
+      "sing",
+      "sings",
+      "singing",
+      "have sung"
+    ],
+    "answer": "sings",
+    "explanation": "'One' is singular and takes 'sings'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-019",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "There ___ several ways to solve the puzzle.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "The real subject 'several ways' is plural.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-020",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "A pair of shoes ___ beside the door.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "'A pair' is treated as singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-021",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The group of dancers ___ practising now.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "The head noun 'group' is singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-022",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Both of the kittens ___ asleep.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "'Both' refers to two, so use a plural verb.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-023",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "One of my classmates ___ in the choir.",
+    "options": [
+      "sing",
+      "sings",
+      "singing",
+      "have sung"
+    ],
+    "answer": "sings",
+    "explanation": "'One' is singular and takes 'sings'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-024",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "There ___ several ways to solve the puzzle.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has"
+    ],
+    "answer": "are",
+    "explanation": "The real subject 'several ways' is plural.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-025",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Subject-verb agreement",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "A pair of shoes ___ beside the door.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have"
+    ],
+    "answer": "is",
+    "explanation": "'A pair' is treated as singular.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-026",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "By the time we arrived, the film ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "have",
+      "was"
+    ],
+    "answer": "had",
+    "explanation": "Use past perfect for an action completed before another past action.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-027",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Please be quiet; the baby ___.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "has sleep"
+    ],
+    "answer": "is sleeping",
+    "explanation": "Present continuous describes an action happening now.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-028",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Last Sunday, our family ___ the Science Centre.",
+    "options": [
+      "visits",
+      "visited",
+      "has visited",
+      "visiting"
+    ],
+    "answer": "visited",
+    "explanation": "A completed action at a definite past time takes simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-029",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "She ___ her homework before dinner every day.",
+    "options": [
+      "complete",
+      "completes",
+      "completed",
+      "is complete"
+    ],
+    "answer": "completes",
+    "explanation": "A habitual action with 'she' takes the simple present form 'completes'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-030",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "When the bell rang, the pupils ___ in the hall.",
+    "options": [
+      "sit",
+      "are sitting",
+      "were sitting",
+      "has sat"
+    ],
+    "answer": "were sitting",
+    "explanation": "Past continuous describes an ongoing past action interrupted by another event.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-031",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "By the time we arrived, the film ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "have",
+      "was"
+    ],
+    "answer": "had",
+    "explanation": "Use past perfect for an action completed before another past action.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-032",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Please be quiet; the baby ___.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "has sleep"
+    ],
+    "answer": "is sleeping",
+    "explanation": "Present continuous describes an action happening now.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-033",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Last Sunday, our family ___ the Science Centre.",
+    "options": [
+      "visits",
+      "visited",
+      "has visited",
+      "visiting"
+    ],
+    "answer": "visited",
+    "explanation": "A completed action at a definite past time takes simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-034",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "She ___ her homework before dinner every day.",
+    "options": [
+      "complete",
+      "completes",
+      "completed",
+      "is complete"
+    ],
+    "answer": "completes",
+    "explanation": "A habitual action with 'she' takes the simple present form 'completes'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-035",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "When the bell rang, the pupils ___ in the hall.",
+    "options": [
+      "sit",
+      "are sitting",
+      "were sitting",
+      "has sat"
+    ],
+    "answer": "were sitting",
+    "explanation": "Past continuous describes an ongoing past action interrupted by another event.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-036",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "By the time we arrived, the film ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "have",
+      "was"
+    ],
+    "answer": "had",
+    "explanation": "Use past perfect for an action completed before another past action.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-037",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Please be quiet; the baby ___.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "has sleep"
+    ],
+    "answer": "is sleeping",
+    "explanation": "Present continuous describes an action happening now.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-038",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Last Sunday, our family ___ the Science Centre.",
+    "options": [
+      "visits",
+      "visited",
+      "has visited",
+      "visiting"
+    ],
+    "answer": "visited",
+    "explanation": "A completed action at a definite past time takes simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-039",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "She ___ her homework before dinner every day.",
+    "options": [
+      "complete",
+      "completes",
+      "completed",
+      "is complete"
+    ],
+    "answer": "completes",
+    "explanation": "A habitual action with 'she' takes the simple present form 'completes'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-040",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "When the bell rang, the pupils ___ in the hall.",
+    "options": [
+      "sit",
+      "are sitting",
+      "were sitting",
+      "has sat"
+    ],
+    "answer": "were sitting",
+    "explanation": "Past continuous describes an ongoing past action interrupted by another event.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-041",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "By the time we arrived, the film ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "have",
+      "was"
+    ],
+    "answer": "had",
+    "explanation": "Use past perfect for an action completed before another past action.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-042",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Please be quiet; the baby ___.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "has sleep"
+    ],
+    "answer": "is sleeping",
+    "explanation": "Present continuous describes an action happening now.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-043",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Last Sunday, our family ___ the Science Centre.",
+    "options": [
+      "visits",
+      "visited",
+      "has visited",
+      "visiting"
+    ],
+    "answer": "visited",
+    "explanation": "A completed action at a definite past time takes simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-044",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "She ___ her homework before dinner every day.",
+    "options": [
+      "complete",
+      "completes",
+      "completed",
+      "is complete"
+    ],
+    "answer": "completes",
+    "explanation": "A habitual action with 'she' takes the simple present form 'completes'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-045",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "When the bell rang, the pupils ___ in the hall.",
+    "options": [
+      "sit",
+      "are sitting",
+      "were sitting",
+      "has sat"
+    ],
+    "answer": "were sitting",
+    "explanation": "Past continuous describes an ongoing past action interrupted by another event.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-046",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "By the time we arrived, the film ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "have",
+      "was"
+    ],
+    "answer": "had",
+    "explanation": "Use past perfect for an action completed before another past action.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-047",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Please be quiet; the baby ___.",
+    "options": [
+      "sleeps",
+      "slept",
+      "is sleeping",
+      "has sleep"
+    ],
+    "answer": "is sleeping",
+    "explanation": "Present continuous describes an action happening now.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-048",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Last Sunday, our family ___ the Science Centre.",
+    "options": [
+      "visits",
+      "visited",
+      "has visited",
+      "visiting"
+    ],
+    "answer": "visited",
+    "explanation": "A completed action at a definite past time takes simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-049",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "She ___ her homework before dinner every day.",
+    "options": [
+      "complete",
+      "completes",
+      "completed",
+      "is complete"
+    ],
+    "answer": "completes",
+    "explanation": "A habitual action with 'she' takes the simple present form 'completes'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-050",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Tenses",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "When the bell rang, the pupils ___ in the hall.",
+    "options": [
+      "sit",
+      "are sitting",
+      "were sitting",
+      "has sat"
+    ],
+    "answer": "were sitting",
+    "explanation": "Past continuous describes an ongoing past action interrupted by another event.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-051",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The kitten hid ___ the sofa when it heard the thunder.",
+    "options": [
+      "under",
+      "between",
+      "among",
+      "across"
+    ],
+    "answer": "under",
+    "explanation": "'Under' shows that the kitten was below the sofa.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-052",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The pupils have been waiting ___ the bus for twenty minutes.",
+    "options": [
+      "at",
+      "for",
+      "to",
+      "by"
+    ],
+    "answer": "for",
+    "explanation": "The correct phrase is 'wait for the bus'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-053",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "We arrived ___ the airport just before noon.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explanation": "Use 'at' for a specific place such as an airport.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-054",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The picture is hanging ___ the fireplace.",
+    "options": [
+      "above",
+      "through",
+      "during",
+      "beside of"
+    ],
+    "answer": "above",
+    "explanation": "'Above' means at a higher position.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-055",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The coach divided the players ___ four teams.",
+    "options": [
+      "into",
+      "among",
+      "between",
+      "onto"
+    ],
+    "answer": "into",
+    "explanation": "The phrase is 'divide into teams'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-056",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The kitten hid ___ the sofa when it heard the thunder.",
+    "options": [
+      "under",
+      "between",
+      "among",
+      "across"
+    ],
+    "answer": "under",
+    "explanation": "'Under' shows that the kitten was below the sofa.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-057",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The pupils have been waiting ___ the bus for twenty minutes.",
+    "options": [
+      "at",
+      "for",
+      "to",
+      "by"
+    ],
+    "answer": "for",
+    "explanation": "The correct phrase is 'wait for the bus'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-058",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "We arrived ___ the airport just before noon.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explanation": "Use 'at' for a specific place such as an airport.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-059",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The picture is hanging ___ the fireplace.",
+    "options": [
+      "above",
+      "through",
+      "during",
+      "beside of"
+    ],
+    "answer": "above",
+    "explanation": "'Above' means at a higher position.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-060",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The coach divided the players ___ four teams.",
+    "options": [
+      "into",
+      "among",
+      "between",
+      "onto"
+    ],
+    "answer": "into",
+    "explanation": "The phrase is 'divide into teams'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-061",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The kitten hid ___ the sofa when it heard the thunder.",
+    "options": [
+      "under",
+      "between",
+      "among",
+      "across"
+    ],
+    "answer": "under",
+    "explanation": "'Under' shows that the kitten was below the sofa.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-062",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The pupils have been waiting ___ the bus for twenty minutes.",
+    "options": [
+      "at",
+      "for",
+      "to",
+      "by"
+    ],
+    "answer": "for",
+    "explanation": "The correct phrase is 'wait for the bus'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-063",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "We arrived ___ the airport just before noon.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explanation": "Use 'at' for a specific place such as an airport.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-064",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The picture is hanging ___ the fireplace.",
+    "options": [
+      "above",
+      "through",
+      "during",
+      "beside of"
+    ],
+    "answer": "above",
+    "explanation": "'Above' means at a higher position.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-065",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The coach divided the players ___ four teams.",
+    "options": [
+      "into",
+      "among",
+      "between",
+      "onto"
+    ],
+    "answer": "into",
+    "explanation": "The phrase is 'divide into teams'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-066",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The kitten hid ___ the sofa when it heard the thunder.",
+    "options": [
+      "under",
+      "between",
+      "among",
+      "across"
+    ],
+    "answer": "under",
+    "explanation": "'Under' shows that the kitten was below the sofa.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-067",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The pupils have been waiting ___ the bus for twenty minutes.",
+    "options": [
+      "at",
+      "for",
+      "to",
+      "by"
+    ],
+    "answer": "for",
+    "explanation": "The correct phrase is 'wait for the bus'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-068",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "We arrived ___ the airport just before noon.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explanation": "Use 'at' for a specific place such as an airport.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-069",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The picture is hanging ___ the fireplace.",
+    "options": [
+      "above",
+      "through",
+      "during",
+      "beside of"
+    ],
+    "answer": "above",
+    "explanation": "'Above' means at a higher position.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-070",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar: Prepositions",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The coach divided the players ___ four teams.",
+    "options": [
+      "into",
+      "among",
+      "between",
+      "onto"
+    ],
+    "answer": "into",
+    "explanation": "The phrase is 'divide into teams'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-071",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The hikers were exhausted after climbing the steep hill. What does 'exhausted' mean?",
+    "options": [
+      "very tired",
+      "very excited",
+      "slightly hungry",
+      "badly injured"
+    ],
+    "answer": "very tired",
+    "explanation": "'Exhausted' means extremely tired.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-072",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Maya was reluctant to speak in front of the large audience. She was ___ to do it.",
+    "options": [
+      "unwilling",
+      "eager",
+      "certain",
+      "proud"
+    ],
+    "answer": "unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-073",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The glass vase was fragile, so Dad wrapped it carefully.",
+    "options": [
+      "easily broken",
+      "very expensive",
+      "extremely heavy",
+      "beautifully shaped"
+    ],
+    "answer": "easily broken",
+    "explanation": "'Fragile' describes something that can break easily.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-074",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The principal praised Amir for his diligence.",
+    "options": [
+      "careful and hard work",
+      "quick running",
+      "loud speaking",
+      "good fortune"
+    ],
+    "answer": "careful and hard work",
+    "explanation": "'Diligence' means steady, careful effort.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-075",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The narrow path was slippery after the rain.",
+    "options": [
+      "not easy to walk on safely",
+      "wide and crowded",
+      "dry and dusty",
+      "brightly lit"
+    ],
+    "answer": "not easy to walk on safely",
+    "explanation": "'Slippery' means likely to cause someone to slide.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-076",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The hikers were exhausted after climbing the steep hill. What does 'exhausted' mean?",
+    "options": [
+      "very tired",
+      "very excited",
+      "slightly hungry",
+      "badly injured"
+    ],
+    "answer": "very tired",
+    "explanation": "'Exhausted' means extremely tired.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-077",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Maya was reluctant to speak in front of the large audience. She was ___ to do it.",
+    "options": [
+      "unwilling",
+      "eager",
+      "certain",
+      "proud"
+    ],
+    "answer": "unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-078",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The glass vase was fragile, so Dad wrapped it carefully.",
+    "options": [
+      "easily broken",
+      "very expensive",
+      "extremely heavy",
+      "beautifully shaped"
+    ],
+    "answer": "easily broken",
+    "explanation": "'Fragile' describes something that can break easily.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-079",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The principal praised Amir for his diligence.",
+    "options": [
+      "careful and hard work",
+      "quick running",
+      "loud speaking",
+      "good fortune"
+    ],
+    "answer": "careful and hard work",
+    "explanation": "'Diligence' means steady, careful effort.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-080",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The narrow path was slippery after the rain.",
+    "options": [
+      "not easy to walk on safely",
+      "wide and crowded",
+      "dry and dusty",
+      "brightly lit"
+    ],
+    "answer": "not easy to walk on safely",
+    "explanation": "'Slippery' means likely to cause someone to slide.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-081",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The hikers were exhausted after climbing the steep hill. What does 'exhausted' mean?",
+    "options": [
+      "very tired",
+      "very excited",
+      "slightly hungry",
+      "badly injured"
+    ],
+    "answer": "very tired",
+    "explanation": "'Exhausted' means extremely tired.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-082",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Maya was reluctant to speak in front of the large audience. She was ___ to do it.",
+    "options": [
+      "unwilling",
+      "eager",
+      "certain",
+      "proud"
+    ],
+    "answer": "unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-083",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The glass vase was fragile, so Dad wrapped it carefully.",
+    "options": [
+      "easily broken",
+      "very expensive",
+      "extremely heavy",
+      "beautifully shaped"
+    ],
+    "answer": "easily broken",
+    "explanation": "'Fragile' describes something that can break easily.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-084",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The principal praised Amir for his diligence.",
+    "options": [
+      "careful and hard work",
+      "quick running",
+      "loud speaking",
+      "good fortune"
+    ],
+    "answer": "careful and hard work",
+    "explanation": "'Diligence' means steady, careful effort.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-085",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The narrow path was slippery after the rain.",
+    "options": [
+      "not easy to walk on safely",
+      "wide and crowded",
+      "dry and dusty",
+      "brightly lit"
+    ],
+    "answer": "not easy to walk on safely",
+    "explanation": "'Slippery' means likely to cause someone to slide.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-086",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The hikers were exhausted after climbing the steep hill. What does 'exhausted' mean?",
+    "options": [
+      "very tired",
+      "very excited",
+      "slightly hungry",
+      "badly injured"
+    ],
+    "answer": "very tired",
+    "explanation": "'Exhausted' means extremely tired.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-087",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Maya was reluctant to speak in front of the large audience. She was ___ to do it.",
+    "options": [
+      "unwilling",
+      "eager",
+      "certain",
+      "proud"
+    ],
+    "answer": "unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-088",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The glass vase was fragile, so Dad wrapped it carefully.",
+    "options": [
+      "easily broken",
+      "very expensive",
+      "extremely heavy",
+      "beautifully shaped"
+    ],
+    "answer": "easily broken",
+    "explanation": "'Fragile' describes something that can break easily.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-089",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The principal praised Amir for his diligence.",
+    "options": [
+      "careful and hard work",
+      "quick running",
+      "loud speaking",
+      "good fortune"
+    ],
+    "answer": "careful and hard work",
+    "explanation": "'Diligence' means steady, careful effort.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-090",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The narrow path was slippery after the rain.",
+    "options": [
+      "not easy to walk on safely",
+      "wide and crowded",
+      "dry and dusty",
+      "brightly lit"
+    ],
+    "answer": "not easy to walk on safely",
+    "explanation": "'Slippery' means likely to cause someone to slide.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-091",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The hikers were exhausted after climbing the steep hill. What does 'exhausted' mean?",
+    "options": [
+      "very tired",
+      "very excited",
+      "slightly hungry",
+      "badly injured"
+    ],
+    "answer": "very tired",
+    "explanation": "'Exhausted' means extremely tired.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-092",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Maya was reluctant to speak in front of the large audience. She was ___ to do it.",
+    "options": [
+      "unwilling",
+      "eager",
+      "certain",
+      "proud"
+    ],
+    "answer": "unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-093",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The glass vase was fragile, so Dad wrapped it carefully.",
+    "options": [
+      "easily broken",
+      "very expensive",
+      "extremely heavy",
+      "beautifully shaped"
+    ],
+    "answer": "easily broken",
+    "explanation": "'Fragile' describes something that can break easily.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-094",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The principal praised Amir for his diligence.",
+    "options": [
+      "careful and hard work",
+      "quick running",
+      "loud speaking",
+      "good fortune"
+    ],
+    "answer": "careful and hard work",
+    "explanation": "'Diligence' means steady, careful effort.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-095",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The narrow path was slippery after the rain.",
+    "options": [
+      "not easy to walk on safely",
+      "wide and crowded",
+      "dry and dusty",
+      "brightly lit"
+    ],
+    "answer": "not easy to walk on safely",
+    "explanation": "'Slippery' means likely to cause someone to slide.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-096",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The hikers were exhausted after climbing the steep hill. What does 'exhausted' mean?",
+    "options": [
+      "very tired",
+      "very excited",
+      "slightly hungry",
+      "badly injured"
+    ],
+    "answer": "very tired",
+    "explanation": "'Exhausted' means extremely tired.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-097",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Maya was reluctant to speak in front of the large audience. She was ___ to do it.",
+    "options": [
+      "unwilling",
+      "eager",
+      "certain",
+      "proud"
+    ],
+    "answer": "unwilling",
+    "explanation": "'Reluctant' means unwilling or hesitant.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-098",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "The glass vase was fragile, so Dad wrapped it carefully.",
+    "options": [
+      "easily broken",
+      "very expensive",
+      "extremely heavy",
+      "beautifully shaped"
+    ],
+    "answer": "easily broken",
+    "explanation": "'Fragile' describes something that can break easily.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-099",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The principal praised Amir for his diligence.",
+    "options": [
+      "careful and hard work",
+      "quick running",
+      "loud speaking",
+      "good fortune"
+    ],
+    "answer": "careful and hard work",
+    "explanation": "'Diligence' means steady, careful effort.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-100",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Vocabulary in context",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "The narrow path was slippery after the rain.",
+    "options": [
+      "not easy to walk on safely",
+      "wide and crowded",
+      "dry and dusty",
+      "brightly lit"
+    ],
+    "answer": "not easy to walk on safely",
+    "explanation": "'Slippery' means likely to cause someone to slide.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-101",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence with correct grammar.",
+    "options": [
+      "The children was excited about the trip.",
+      "The children were excited about the trip.",
+      "The children is excited about the trip.",
+      "The children be excited about the trip."
+    ],
+    "answer": "The children were excited about the trip.",
+    "explanation": "The plural subject 'children' takes 'were'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-102",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the correctly punctuated sentence.",
+    "options": [
+      "“Where are you going?” asked Ben.",
+      "“Where are you going”? asked Ben.",
+      "Where are you going,” asked Ben.",
+      "“Where are you going,” asked Ben?"
+    ],
+    "answer": "“Where are you going?” asked Ben.",
+    "explanation": "The question mark belongs inside the closing quotation mark.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-103",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence with the correct word form.",
+    "options": [
+      "The athlete ran quick to the finish line.",
+      "The athlete ran quickly to the finish line.",
+      "The athlete ran quickerly to the finish line.",
+      "The athlete ran quickness to the finish line."
+    ],
+    "answer": "The athlete ran quickly to the finish line.",
+    "explanation": "An adverb, 'quickly', describes how the athlete ran.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-104",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily.",
+    "options": [
+      "but",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": "but",
+    "explanation": "'But' joins two contrasting ideas.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-105",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence that is in the past tense.",
+    "options": [
+      "The dog barks at the postman.",
+      "The dog is barking at the postman.",
+      "The dog barked at the postman.",
+      "The dog will bark at the postman."
+    ],
+    "answer": "The dog barked at the postman.",
+    "explanation": "'Barked' is the simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-106",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the sentence with correct grammar.",
+    "options": [
+      "The children was excited about the trip.",
+      "The children were excited about the trip.",
+      "The children is excited about the trip.",
+      "The children be excited about the trip."
+    ],
+    "answer": "The children were excited about the trip.",
+    "explanation": "The plural subject 'children' takes 'were'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-107",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the correctly punctuated sentence.",
+    "options": [
+      "“Where are you going?” asked Ben.",
+      "“Where are you going”? asked Ben.",
+      "Where are you going,” asked Ben.",
+      "“Where are you going,” asked Ben?"
+    ],
+    "answer": "“Where are you going?” asked Ben.",
+    "explanation": "The question mark belongs inside the closing quotation mark.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-108",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the sentence with the correct word form.",
+    "options": [
+      "The athlete ran quick to the finish line.",
+      "The athlete ran quickly to the finish line.",
+      "The athlete ran quickerly to the finish line.",
+      "The athlete ran quickness to the finish line."
+    ],
+    "answer": "The athlete ran quickly to the finish line.",
+    "explanation": "An adverb, 'quickly', describes how the athlete ran.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-109",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily.",
+    "options": [
+      "but",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": "but",
+    "explanation": "'But' joins two contrasting ideas.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-110",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the sentence that is in the past tense.",
+    "options": [
+      "The dog barks at the postman.",
+      "The dog is barking at the postman.",
+      "The dog barked at the postman.",
+      "The dog will bark at the postman."
+    ],
+    "answer": "The dog barked at the postman.",
+    "explanation": "'Barked' is the simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-111",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence with correct grammar.",
+    "options": [
+      "The children was excited about the trip.",
+      "The children were excited about the trip.",
+      "The children is excited about the trip.",
+      "The children be excited about the trip."
+    ],
+    "answer": "The children were excited about the trip.",
+    "explanation": "The plural subject 'children' takes 'were'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-112",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the correctly punctuated sentence.",
+    "options": [
+      "“Where are you going?” asked Ben.",
+      "“Where are you going”? asked Ben.",
+      "Where are you going,” asked Ben.",
+      "“Where are you going,” asked Ben?"
+    ],
+    "answer": "“Where are you going?” asked Ben.",
+    "explanation": "The question mark belongs inside the closing quotation mark.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-113",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence with the correct word form.",
+    "options": [
+      "The athlete ran quick to the finish line.",
+      "The athlete ran quickly to the finish line.",
+      "The athlete ran quickerly to the finish line.",
+      "The athlete ran quickness to the finish line."
+    ],
+    "answer": "The athlete ran quickly to the finish line.",
+    "explanation": "An adverb, 'quickly', describes how the athlete ran.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-114",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily.",
+    "options": [
+      "but",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": "but",
+    "explanation": "'But' joins two contrasting ideas.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-115",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence that is in the past tense.",
+    "options": [
+      "The dog barks at the postman.",
+      "The dog is barking at the postman.",
+      "The dog barked at the postman.",
+      "The dog will bark at the postman."
+    ],
+    "answer": "The dog barked at the postman.",
+    "explanation": "'Barked' is the simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-116",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the sentence with correct grammar.",
+    "options": [
+      "The children was excited about the trip.",
+      "The children were excited about the trip.",
+      "The children is excited about the trip.",
+      "The children be excited about the trip."
+    ],
+    "answer": "The children were excited about the trip.",
+    "explanation": "The plural subject 'children' takes 'were'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-117",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the correctly punctuated sentence.",
+    "options": [
+      "“Where are you going?” asked Ben.",
+      "“Where are you going”? asked Ben.",
+      "Where are you going,” asked Ben.",
+      "“Where are you going,” asked Ben?"
+    ],
+    "answer": "“Where are you going?” asked Ben.",
+    "explanation": "The question mark belongs inside the closing quotation mark.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-118",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the sentence with the correct word form.",
+    "options": [
+      "The athlete ran quick to the finish line.",
+      "The athlete ran quickly to the finish line.",
+      "The athlete ran quickerly to the finish line.",
+      "The athlete ran quickness to the finish line."
+    ],
+    "answer": "The athlete ran quickly to the finish line.",
+    "explanation": "An adverb, 'quickly', describes how the athlete ran.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-119",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily.",
+    "options": [
+      "but",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": "but",
+    "explanation": "'But' joins two contrasting ideas.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-120",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the sentence that is in the past tense.",
+    "options": [
+      "The dog barks at the postman.",
+      "The dog is barking at the postman.",
+      "The dog barked at the postman.",
+      "The dog will bark at the postman."
+    ],
+    "answer": "The dog barked at the postman.",
+    "explanation": "'Barked' is the simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-121",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence with correct grammar.",
+    "options": [
+      "The children was excited about the trip.",
+      "The children were excited about the trip.",
+      "The children is excited about the trip.",
+      "The children be excited about the trip."
+    ],
+    "answer": "The children were excited about the trip.",
+    "explanation": "The plural subject 'children' takes 'were'.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-122",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the correctly punctuated sentence.",
+    "options": [
+      "“Where are you going?” asked Ben.",
+      "“Where are you going”? asked Ben.",
+      "Where are you going,” asked Ben.",
+      "“Where are you going,” asked Ben?"
+    ],
+    "answer": "“Where are you going?” asked Ben.",
+    "explanation": "The question mark belongs inside the closing quotation mark.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-123",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence with the correct word form.",
+    "options": [
+      "The athlete ran quick to the finish line.",
+      "The athlete ran quickly to the finish line.",
+      "The athlete ran quickerly to the finish line.",
+      "The athlete ran quickness to the finish line."
+    ],
+    "answer": "The athlete ran quickly to the finish line.",
+    "explanation": "An adverb, 'quickly', describes how the athlete ran.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-124",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Choose the best conjunction: I wanted to play outside, ___ it was raining heavily.",
+    "options": [
+      "but",
+      "because",
+      "so that",
+      "unless"
+    ],
+    "answer": "but",
+    "explanation": "'But' joins two contrasting ideas.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-125",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Grammar and editing",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Choose the sentence that is in the past tense.",
+    "options": [
+      "The dog barks at the postman.",
+      "The dog is barking at the postman.",
+      "The dog barked at the postman.",
+      "The dog will bark at the postman."
+    ],
+    "answer": "The dog barked at the postman.",
+    "explanation": "'Barked' is the simple past tense.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-126",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'Jia Wei tucked the invitation into his pocket and checked the date twice. He had been waiting months for the robotics showcase.' Why did he check the date twice?",
+    "options": [
+      "He was eager not to miss the event.",
+      "He had forgotten his own birthday.",
+      "He wanted to change the venue.",
+      "He disliked robotics."
+    ],
+    "answer": "He was eager not to miss the event.",
+    "explanation": "His excitement and long wait suggest he wanted to make sure he had the correct date.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-127",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Although the sky darkened, Priya continued watering the seedlings before bringing the pots indoors.' What does this tell you about Priya?",
+    "options": [
+      "She is responsible and attentive.",
+      "She is careless with plants.",
+      "She dislikes gardening.",
+      "She cannot recognise clouds."
+    ],
+    "answer": "She is responsible and attentive.",
+    "explanation": "She finishes caring for the seedlings and protects them when rain seems likely.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-128",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The old man smiled as the children returned his missing spectacles.' How was he probably feeling?",
+    "options": [
+      "Grateful",
+      "Furious",
+      "Confused",
+      "Bored"
+    ],
+    "answer": "Grateful",
+    "explanation": "His smile after receiving his spectacles suggests gratitude.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-129",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'Daniel lowered his voice when he entered the library.' Why did he do this?",
+    "options": [
+      "To avoid disturbing others",
+      "To make the librarian angry",
+      "Because he had lost his voice",
+      "To call his friend outside"
+    ],
+    "answer": "To avoid disturbing others",
+    "explanation": "People speak quietly in libraries so others can read.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-130",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The team was trailing by two points, but nobody stopped encouraging one another.' What quality did the team show?",
+    "options": [
+      "Perseverance",
+      "Dishonesty",
+      "Impatience",
+      "Selfishness"
+    ],
+    "answer": "Perseverance",
+    "explanation": "They continued supporting one another despite being behind.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-131",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Jia Wei tucked the invitation into his pocket and checked the date twice. He had been waiting months for the robotics showcase.' Why did he check the date twice?",
+    "options": [
+      "He was eager not to miss the event.",
+      "He had forgotten his own birthday.",
+      "He wanted to change the venue.",
+      "He disliked robotics."
+    ],
+    "answer": "He was eager not to miss the event.",
+    "explanation": "His excitement and long wait suggest he wanted to make sure he had the correct date.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-132",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'Although the sky darkened, Priya continued watering the seedlings before bringing the pots indoors.' What does this tell you about Priya?",
+    "options": [
+      "She is responsible and attentive.",
+      "She is careless with plants.",
+      "She dislikes gardening.",
+      "She cannot recognise clouds."
+    ],
+    "answer": "She is responsible and attentive.",
+    "explanation": "She finishes caring for the seedlings and protects them when rain seems likely.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-133",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The old man smiled as the children returned his missing spectacles.' How was he probably feeling?",
+    "options": [
+      "Grateful",
+      "Furious",
+      "Confused",
+      "Bored"
+    ],
+    "answer": "Grateful",
+    "explanation": "His smile after receiving his spectacles suggests gratitude.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-134",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Daniel lowered his voice when he entered the library.' Why did he do this?",
+    "options": [
+      "To avoid disturbing others",
+      "To make the librarian angry",
+      "Because he had lost his voice",
+      "To call his friend outside"
+    ],
+    "answer": "To avoid disturbing others",
+    "explanation": "People speak quietly in libraries so others can read.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-135",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'The team was trailing by two points, but nobody stopped encouraging one another.' What quality did the team show?",
+    "options": [
+      "Perseverance",
+      "Dishonesty",
+      "Impatience",
+      "Selfishness"
+    ],
+    "answer": "Perseverance",
+    "explanation": "They continued supporting one another despite being behind.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-136",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Jia Wei tucked the invitation into his pocket and checked the date twice. He had been waiting months for the robotics showcase.' Why did he check the date twice?",
+    "options": [
+      "He was eager not to miss the event.",
+      "He had forgotten his own birthday.",
+      "He wanted to change the venue.",
+      "He disliked robotics."
+    ],
+    "answer": "He was eager not to miss the event.",
+    "explanation": "His excitement and long wait suggest he wanted to make sure he had the correct date.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-137",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Although the sky darkened, Priya continued watering the seedlings before bringing the pots indoors.' What does this tell you about Priya?",
+    "options": [
+      "She is responsible and attentive.",
+      "She is careless with plants.",
+      "She dislikes gardening.",
+      "She cannot recognise clouds."
+    ],
+    "answer": "She is responsible and attentive.",
+    "explanation": "She finishes caring for the seedlings and protects them when rain seems likely.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-138",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'The old man smiled as the children returned his missing spectacles.' How was he probably feeling?",
+    "options": [
+      "Grateful",
+      "Furious",
+      "Confused",
+      "Bored"
+    ],
+    "answer": "Grateful",
+    "explanation": "His smile after receiving his spectacles suggests gratitude.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-139",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Daniel lowered his voice when he entered the library.' Why did he do this?",
+    "options": [
+      "To avoid disturbing others",
+      "To make the librarian angry",
+      "Because he had lost his voice",
+      "To call his friend outside"
+    ],
+    "answer": "To avoid disturbing others",
+    "explanation": "People speak quietly in libraries so others can read.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-140",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The team was trailing by two points, but nobody stopped encouraging one another.' What quality did the team show?",
+    "options": [
+      "Perseverance",
+      "Dishonesty",
+      "Impatience",
+      "Selfishness"
+    ],
+    "answer": "Perseverance",
+    "explanation": "They continued supporting one another despite being behind.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-141",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'Jia Wei tucked the invitation into his pocket and checked the date twice. He had been waiting months for the robotics showcase.' Why did he check the date twice?",
+    "options": [
+      "He was eager not to miss the event.",
+      "He had forgotten his own birthday.",
+      "He wanted to change the venue.",
+      "He disliked robotics."
+    ],
+    "answer": "He was eager not to miss the event.",
+    "explanation": "His excitement and long wait suggest he wanted to make sure he had the correct date.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-142",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Although the sky darkened, Priya continued watering the seedlings before bringing the pots indoors.' What does this tell you about Priya?",
+    "options": [
+      "She is responsible and attentive.",
+      "She is careless with plants.",
+      "She dislikes gardening.",
+      "She cannot recognise clouds."
+    ],
+    "answer": "She is responsible and attentive.",
+    "explanation": "She finishes caring for the seedlings and protects them when rain seems likely.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-143",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The old man smiled as the children returned his missing spectacles.' How was he probably feeling?",
+    "options": [
+      "Grateful",
+      "Furious",
+      "Confused",
+      "Bored"
+    ],
+    "answer": "Grateful",
+    "explanation": "His smile after receiving his spectacles suggests gratitude.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-144",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'Daniel lowered his voice when he entered the library.' Why did he do this?",
+    "options": [
+      "To avoid disturbing others",
+      "To make the librarian angry",
+      "Because he had lost his voice",
+      "To call his friend outside"
+    ],
+    "answer": "To avoid disturbing others",
+    "explanation": "People speak quietly in libraries so others can read.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-145",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The team was trailing by two points, but nobody stopped encouraging one another.' What quality did the team show?",
+    "options": [
+      "Perseverance",
+      "Dishonesty",
+      "Impatience",
+      "Selfishness"
+    ],
+    "answer": "Perseverance",
+    "explanation": "They continued supporting one another despite being behind.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-146",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Jia Wei tucked the invitation into his pocket and checked the date twice. He had been waiting months for the robotics showcase.' Why did he check the date twice?",
+    "options": [
+      "He was eager not to miss the event.",
+      "He had forgotten his own birthday.",
+      "He wanted to change the venue.",
+      "He disliked robotics."
+    ],
+    "answer": "He was eager not to miss the event.",
+    "explanation": "His excitement and long wait suggest he wanted to make sure he had the correct date.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-147",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'Although the sky darkened, Priya continued watering the seedlings before bringing the pots indoors.' What does this tell you about Priya?",
+    "options": [
+      "She is responsible and attentive.",
+      "She is careless with plants.",
+      "She dislikes gardening.",
+      "She cannot recognise clouds."
+    ],
+    "answer": "She is responsible and attentive.",
+    "explanation": "She finishes caring for the seedlings and protects them when rain seems likely.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-148",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'The old man smiled as the children returned his missing spectacles.' How was he probably feeling?",
+    "options": [
+      "Grateful",
+      "Furious",
+      "Confused",
+      "Bored"
+    ],
+    "answer": "Grateful",
+    "explanation": "His smile after receiving his spectacles suggests gratitude.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-149",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Read: 'Daniel lowered his voice when he entered the library.' Why did he do this?",
+    "options": [
+      "To avoid disturbing others",
+      "To make the librarian angry",
+      "Because he had lost his voice",
+      "To call his friend outside"
+    ],
+    "answer": "To avoid disturbing others",
+    "explanation": "People speak quietly in libraries so others can read.",
+    "marks": 1
+  },
+  {
+    "id": "ENG-150",
+    "subject": "English",
+    "level": "Primary 5",
+    "topic": "Comprehension and inference",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Read: 'The team was trailing by two points, but nobody stopped encouraging one another.' What quality did the team show?",
+    "options": [
+      "Perseverance",
+      "Dishonesty",
+      "Impatience",
+      "Selfishness"
+    ],
+    "answer": "Perseverance",
+    "explanation": "They continued supporting one another despite being behind.",
+    "marks": 1
+  }
+]
